@@ -338,7 +338,8 @@ with tab_builder:
 with tab_figma:
     st.subheader("Figma UI / UX Blueprint (4-Screen Self-Serve Flow)")
     st.markdown(
-        "Designed for **IT & Procurement Admins**—hiding raw coding boilerplate behind a guided 4-step studio while giving technical reviewers full transparency into the generated code, AST scan, and sandbox telemetry."
+        "Designed for **IT & Procurement Admins**—hiding raw coding boilerplate behind a guided 4-step studio while giving technical reviewers full transparency into the generated code, AST scan, and sandbox telemetry. "
+        "[Open Editable Design in Figma](https://www.figma.com/design/7c44nADXP6ZoSCXPNHAPMm?node-id=3-36)"
     )
     img_path = ensure_figma_asset()
     st.image(str(img_path), use_container_width=True, caption="CloudEagle AI Integration Builder — 4-Screen Figma Wireframe Flow")
